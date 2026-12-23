@@ -1,5 +1,4 @@
 [
   { "block": "posts", "lang": "en", "url": "https://techspheredynamics.com/feed/" },
-  { "block": "posts", "lang": "es", "url": "https://javiarmesto.substack.com/feed" },
   { "block": "videos", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxwmKqwjNLeYUH6eiZhhX-w" }
 ]

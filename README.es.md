@@ -82,14 +82,12 @@ Una extensión que enseña los tickets de todos compila sin problema. [Juega la 
 - [Add cited knowledge consultation skill for Business Central](https://github.com/microsoft/BCQuality/pull/222) · `microsoft/BCQuality` · 30 oct 2026
 <!-- upstream:end -->
 
-**Lo último en [Substack](https://javiarmesto.substack.com)**
+**Entradas destacadas en [Substack](https://javiarmesto.substack.com)**
 
-<!-- posts:start -->
-- [Cómo revisar un plan de desarrollo en AL con BCQuality](https://javiarmesto.substack.com/p/como-revisar-un-plan-de-desarrollo) · 22 dic 2026
-- [ALDC 6.0 da el paso a la factoría de desarrollo AL](https://javiarmesto.substack.com/p/aldc-60-da-el-paso-a-la-factoria) · 14 dic 2026
-- [Business Skills en Business Central: enseñar a Copilot cómo trabaja nuestra empresa](https://javiarmesto.substack.com/p/business-skills-en-business-central) · 11 dic 2026
-- [El presupuesto: la pieza que falta cuando trabajamos con agentes](https://javiarmesto.substack.com/p/el-presupuesto-la-pieza-que-falta) · 11 dic 2026
-<!-- posts:end -->
+- [Cómo revisar un plan de desarrollo en AL con BCQuality](https://javiarmesto.substack.com/p/como-revisar-un-plan-de-desarrollo)
+- [ALDC 6.0 da el paso a la factoría de desarrollo AL](https://javiarmesto.substack.com/p/aldc-60-da-el-paso-a-la-factoria)
+- [Business Skills en Business Central: enseñar a Copilot cómo trabaja nuestra empresa](https://javiarmesto.substack.com/p/business-skills-en-business-central)
+- [El presupuesto: la pieza que falta cuando trabajamos con agentes](https://javiarmesto.substack.com/p/el-presupuesto-la-pieza-que-falta)
 
 **Lo último en [YouTube](https://www.youtube.com/@techspheredynamics9753)**
 
