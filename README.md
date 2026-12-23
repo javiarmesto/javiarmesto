@@ -1,39 +1,101 @@
-# Javier Armesto
+**English** · [Español](README.es.md)
 
-**Business Central · AL · Ingeniería agéntica**
+<p><img src="assets/header.en.svg" width="100%" alt="Javier Armesto González. I put AI to work inside real business processes. A flow drawn on graph paper: request, spec, a human decision, agents build in parallel, review, another human decision, extension."></p>
 
-Responsable de I+D e IA en VS Sistemas. Microsoft MVP y Microsoft Certified Trainer. Comparto herramientas, guías y materiales para llevar la IA a la práctica en el desarrollo y las aplicaciones de negocio.
+I'm Head of R&D & AI at VS Sistemas, a Microsoft MVP in Business Central and a lecturer at Universidad Pablo de Olavide. I've spent over fifteen years in the Business Central world, long enough to know that code which compiles can still be the wrong code. Most of what I publish here starts from that.
 
-**[Explora mi cuaderno público de proyectos y sesiones](https://javier-armesto-bc-ai-hub.vercel.app)** · [Colección en GitHub](https://github.com/javiarmesto/bc-ai-collection)
+[Project notebook](https://javier-armesto-bc-ai-hub.vercel.app) · [TechSphere Dynamics](https://techspheredynamics.com) · [Substack](https://javiarmesto.substack.com) · [YouTube](https://www.youtube.com/@techspheredynamics9753) · [X](https://x.com/javiarmesto) · [Sessionize](https://sessionize.com/javiarmesto)
 
-## ALDC · AL Agentic Engineering System
+### On my desk
 
-Mi proyecto principal: agentes especializados, skills reutilizables y controles humanos para trabajar desde los requisitos hasta la revisión de extensiones de Business Central. Distribuciones para Copilot Chat, Copilot CLI, Claude Code y Codex.
+**Building** the ALDC factory: the same way of working in Claude Code, GitHub Copilot CLI and Codex CLI.
 
-[Repositorio ALDC](https://github.com/javiarmesto/ALDC-AL-Development-Collection) · [Instalación](https://javiarmesto.github.io/ALDC-AL-Development-Collection/start-es/) · [Laboratorios](https://github.com/javiarmesto/aldc-workshop-lab)
+**Contributing** cited Business Central knowledge to [microsoft/BCQuality](https://github.com/microsoft/BCQuality).
 
-## Conocimiento, evaluación e integración
+**Ask me about** writing specs an agent can't misread, reviewing AL you didn't write, and connecting Business Central through MCP.
 
-| Recurso | Qué encontrarás |
+### The projects
+
+<p><img src="assets/map.en.svg" width="100%" alt="Four projects around Business Central. ALDC: did we build what they asked for? Ático: can I just ask the ERP? CIRCE: who maintains this agent? DELFOS: is this number right?"></p>
+
+#### [ALDC · AL Development Collection](https://github.com/javiarmesto/ALDC-AL-Development-Collection)
+
+Takes an AL extension from the original request to a reviewed delivery. You approve the scope, agents build it and you decide whether it gets merged. This is the kind of thing it's there to catch:
+
+```gherkin
+Given Ana and Leo each have an open ticket
+When  Ana asks "show me my open tickets"
+Then  she sees hers, and nobody else's
+```
+
+An extension that shows everyone's tickets compiles perfectly. [Play the demo](https://javiarmesto.github.io/ALDC-AL-Development-Collection/factory-demo/) and find the missing rule, or go to the [quick start](https://github.com/javiarmesto/ALDC-AL-Development-Collection#quick-start).
+
+<!-- release:start -->
+Latest stable: [ALDC 6.2.2](https://github.com/javiarmesto/ALDC-AL-Development-Collection/releases/tag/aldc-v6.2.2) · 22 Dec 2026
+<!-- release:end -->
+
+#### Also in the notebook
+
+| Project | What it's for |
 |---|---|
-| [BCQuality · original](https://github.com/microsoft/BCQuality) / [mi fork](https://github.com/javiarmesto/BCQuality) | Conocimiento y revisión AL con citas. Mi fork incorpora al-knowledge para diseño y especificación; conserva la autoría original. |
-| [BC-Bench Guide EN/ES](https://github.com/javiarmesto/BC-Bench-Guide) | Guía propia para experimentos reproducibles con el [framework de Microsoft](https://github.com/microsoft/BC-Bench). |
-| [Ático](https://github.com/javiarmesto/Atico-a-Business-Central-M365-Cowork-plugin-guide) | Integración de Business Central con Cowork mediante MCP. |
-| [CIRCE](https://github.com/javiarmesto/CIRCE-Agent-Squad-for-Microsoft-Copilot-Studio) | Agentes de Copilot Studio y casos de negocio. |
+| [aldc-verify](https://github.com/javiarmesto/aldc-verify-plugin) | Stops an agent from finishing its turn with AL compile errors it introduced. |
+| [Ático](https://github.com/javiarmesto/Atico-a-Business-Central-M365-Cowork-plugin-guide) | Brings Business Central into Microsoft 365 Copilot Cowork through MCP. |
+| [CIRCE](https://github.com/javiarmesto/CIRCE-Agent-Squad-for-Microsoft-Copilot-Studio) | Copilot Studio agents written as code, with review conventions. |
+| [DELFOS](https://github.com/javiarmesto/DELFOS-An-Agent-Squad-PowerBI-GitHub-Copilot) | Expert modes and skills for Power BI development. |
+| [BC-Bench Guide](https://github.com/javiarmesto/BC-Bench-Guide) | How to run and read experiments with [Microsoft's BC-Bench](https://github.com/microsoft/BC-Bench). |
 
-## Sesiones y temas
+### The book
 
-| Edición | Temas y materiales |
+[**Copilots and Agents for Dynamics 365 Business Central**](https://demiliani.com/2026/10/23/copilots-and-agents-for-dynamics-365-business-central-our-new-book-is-out/) (Packt, October 2026), with Stefano Demiliani, Dmitry Katson and Roberto Corella. I wrote chapters 1 and 7. The [code is on GitHub](https://github.com/PacktPublishing/Copilots-and-Agents-for-Dynamics-365-Business-Central).
+
+### Learn by doing
+
+| Workshop | You finish with |
 |---|---|
-| [Bizz Summit ES · 3 octubre 2026](https://github.com/javiarmesto/BizzSummit2026) | Copilot Studio desde VS Code, conocimiento y skills. [Demo de compras](https://github.com/javiarmesto/circe-compras-copilot-studio), con datos ficticios. |
-| [Companial · 1 octubre 2026](https://github.com/javiarmesto/companial-workshop-2026) | ALDC, AL, skills, plugins y revisión BCQuality. Jornada con Roberto Corella. |
-| SevillaERP Innovate · 22 septiembre 2026 | IA aplicada al ERP, Business Central y MCP. |
-| Workshop París · 19 septiembre 2026 | IA agéntica enfocada a AL. |
-| [Huelva Summit · 14 octubre 2026](https://huelvasummit.es/) · próxima | Mi equipo de agentes: asistentes, desarrollo agéntico e Intelligent UI. |
-| [Directions EMEA 2026](https://github.com/javiarmesto/Directions26_Session) · en preparación | Deja de reinventar AL: ALDC, skills y comunidad. Con Fernando Artigas. |
+| [BCQuality in Action](https://github.com/javiarmesto/bcquality-in-action) | Four AL labs where you check an assistant's advice against its sources. Runs in the browser, no account needed. |
+| [Spec-driven AL](https://github.com/javiarmesto/aldc-workshop-lab) | One feature taken from request to review in an hour. |
+| [Your first MCP server](https://github.com/javiarmesto/Workshop-MCP-Server-Directions-Lab) | A Python server that answers with sample data, or with your own sandbox. |
+| [Business Central + Copilot Studio](https://github.com/javiarmesto/Workshop-Build-BC-mcp-CS-Agent) | An agent that reads live data from your ERP. In Spanish. |
 
-Los proyectos propios y las contribuciones a iniciativas de comunidad se identifican por separado. Consulta los requisitos, licencias y límites de cada recurso en su repositorio.
+### On stage
 
-[TechSphere Dynamics](https://techspheredynamics.com) · [Substack](https://javiarmesto.substack.com) · [YouTube](https://www.youtube.com/@techspheredynamics9753)
+| 2026 | Where | What |
+|---|---|---|
+| 27–29 Oct | Directions EMEA, Paris | [Spec-driven AL development](https://github.com/javiarmesto/aldc-workshop-lab), with Roberto Corella. Stop reinventing AL, with Fernando Artigas. |
+| 14 Oct | [Huelva Summit](https://huelvasummit.es/) | My team of agents. |
+| 3 Oct | [Bizz Summit ES](https://github.com/javiarmesto/BizzSummit2026) | Copilot Studio from VS Code. [Purchasing demo](https://github.com/javiarmesto/circe-compras-copilot-studio). |
+| 1 Oct | [Companial](https://github.com/javiarmesto/companial-workshop-2026) | A full day of ALDC, with Roberto Corella. |
+| 22 Sep | SevillaERP Innovate | AI applied to the ERP. |
+| 19 Sep | Paris workshop | Agentic AL development. |
 
-_Actualización: 10 de octubre de 2026._
+### Logbook
+
+<p><img src="assets/logbook.en.svg" width="100%" alt="Public logbook: pull requests merged into Microsoft repositories, stars on my own repositories, public pull requests merged, and a bar chart of merged pull requests per month over the last twelve months."></p>
+
+**Accepted in other people's repos**
+
+<!-- upstream:start -->
+- [Clarify company selection after Reset and test intentional remote reads](https://github.com/microsoft/BCQuality/pull/325) · `microsoft/BCQuality` · 18 Dec 2026
+- [Check the original row version when saving a detached AL edit](https://github.com/microsoft/BCQuality/pull/324) · `microsoft/BCQuality` · 18 Dec 2026
+- [knowledge(ui): define per-record page outputs on every control-flow path](https://github.com/microsoft/BCQuality/pull/234) · `microsoft/BCQuality` · 6 Nov 2026
+- [knowledge(web-services): describe API objects intended for MCP tools](https://github.com/microsoft/BCQuality/pull/233) · `microsoft/BCQuality` · 4 Nov 2026
+- [Add cited knowledge consultation skill for Business Central](https://github.com/microsoft/BCQuality/pull/222) · `microsoft/BCQuality` · 30 Oct 2026
+<!-- upstream:end -->
+
+**Latest on [TechSphere Dynamics](https://techspheredynamics.com)**
+
+<!-- posts:start -->
+- [BCQuality in Action – Four hands-on labs for Business Central developers](https://techspheredynamics.com/2026/12/22/bcquality-in-action-business-central-al-labs/) · 22 Dec 2026
+- [Copilots & Agents for BC #7: Where’s My Next Session?](https://techspheredynamics.com/2026/12/21/copilots-agents-bc-7-wheres-my-next-session/) · 21 Dec 2026
+- [Gardening Harness: our job is no longer writing code, it is tending the garden](https://techspheredynamics.com/2026/12/17/aldc-gardening-harness/) · 17 Dec 2026
+- [ALDC 6.0 brings a local development factory to Business Central](https://techspheredynamics.com/2026/12/14/aldc-6-local-al-development-factory-business-central/) · 14 Dec 2026
+<!-- posts:end -->
+
+**Latest on [YouTube](https://www.youtube.com/@techspheredynamics9753)**
+
+<!-- videos:start -->
+- [ALDC: Gardening Harness, cuidar el jardín (3/3)](https://www.youtube.com/watch?v=pO2C7zcjnAY)
+- [Your AI can write AL. Who decides what it builds? ALDC 6.0 for Business Central](https://www.youtube.com/watch?v=rlxtEIPDD4Q)
+- [Tu IA ya escribe AL. ¿Quién decide qué construye? ALDC 6.0 para Business Central](https://www.youtube.com/watch?v=nDKPD066X7c)
+- [Business Skills en Business Central: procesos de tu empresa para Copilot, probado sin y con skill](https://www.youtube.com/watch?v=4iykDRQJXnk)
+<!-- videos:end -->
