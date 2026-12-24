@@ -31,7 +31,7 @@ Then  she sees hers, and nobody else's
 An extension that shows everyone's tickets compiles perfectly. [Play the demo](https://javiarmesto.github.io/ALDC-AL-Development-Collection/factory-demo/) and find the missing rule, or go to the [quick start](https://github.com/javiarmesto/ALDC-AL-Development-Collection#quick-start).
 
 <!-- release:start -->
-Latest stable: [ALDC 6.2.2](https://github.com/javiarmesto/ALDC-AL-Development-Collection/releases/tag/aldc-v6.2.2) · 22 Dec 2026
+Latest stable: [ALDC 6.3.1](https://github.com/javiarmesto/ALDC-AL-Development-Collection/releases/tag/aldc-v6.3.1) · 23 Dec 2026
 <!-- release:end -->
 
 #### Also in the notebook

@@ -31,7 +31,7 @@ Entonces ve el suyo y el de nadie más
 Una extensión que enseña los tickets de todos compila sin problema. [Juega la demo](https://javiarmesto.github.io/ALDC-AL-Development-Collection/factory-demo-es/) y encuentra la regla que falta, o ve a la [instalación](https://javiarmesto.github.io/ALDC-AL-Development-Collection/start-es/).
 
 <!-- release:start -->
-Última estable: [ALDC 6.2.2](https://github.com/javiarmesto/ALDC-AL-Development-Collection/releases/tag/aldc-v6.2.2) · 22 dic 2026
+Última estable: [ALDC 6.3.1](https://github.com/javiarmesto/ALDC-AL-Development-Collection/releases/tag/aldc-v6.3.1) · 23 dic 2026
 <!-- release:end -->
 
 #### También en el cuaderno
