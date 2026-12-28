@@ -94,8 +94,8 @@ Latest stable: [ALDC 6.3.1](https://github.com/javiarmesto/ALDC-AL-Development-C
 **Latest on [YouTube](https://www.youtube.com/@techspheredynamics9753)**
 
 <!-- videos:start -->
-- [ALDC: Gardening Harness, cuidar el jardín (3/3)](https://www.youtube.com/watch?v=pO2C7zcjnAY)
-- [Your AI can write AL. Who decides what it builds? ALDC 6.0 for Business Central](https://www.youtube.com/watch?v=rlxtEIPDD4Q)
-- [Tu IA ya escribe AL. ¿Quién decide qué construye? ALDC 6.0 para Business Central](https://www.youtube.com/watch?v=nDKPD066X7c)
-- [Business Skills en Business Central: procesos de tu empresa para Copilot, probado sin y con skill](https://www.youtube.com/watch?v=4iykDRQJXnk)
+- [The Agenda Won’t Build Itself \| Four AL Copilots • Ep 2](https://www.youtube.com/watch?v=savJohvXxbY) · 26 Dec 2026
+- [Should I Go to CronusConf? \| Copilot Studio • Ep 1](https://www.youtube.com/watch?v=ZKeEHxFysts) · 24 Dec 2026
+- [The CronusConf Chronicles \| The Whole Story in 8 Agents • Prologue](https://www.youtube.com/watch?v=SGDiPC45XZc) · 24 Dec 2026
+- [BCQuality in 43 seconds: review an AL development plan](https://www.youtube.com/shorts/cBUKd_NiHMo) · 21 Dec 2026
 <!-- videos:end -->
