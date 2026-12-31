@@ -85,10 +85,10 @@ Latest stable: [ALDC 6.3.1](https://github.com/javiarmesto/ALDC-AL-Development-C
 **Latest on [TechSphere Dynamics](https://techspheredynamics.com)**
 
 <!-- posts:start -->
+- [My 2026 in 70 seconds](https://techspheredynamics.com/2026/12/30/my-2026-in-70-seconds/) · 30 Dec 2026
 - [Sharing to learn. A test that passes even when Cancel saves the note](https://techspheredynamics.com/2026/12/29/sharing-to-learn-business-central-wrapped-2026/) · 29 Dec 2026
 - [BCQuality in Action – Four hands-on labs for Business Central developers](https://techspheredynamics.com/2026/12/22/bcquality-in-action-business-central-al-labs/) · 22 Dec 2026
 - [Copilots & Agents for BC #7: Where’s My Next Session?](https://techspheredynamics.com/2026/12/21/copilots-agents-bc-7-wheres-my-next-session/) · 21 Dec 2026
-- [Gardening Harness: our job is no longer writing code, it is tending the garden](https://techspheredynamics.com/2026/12/17/aldc-gardening-harness/) · 17 Dec 2026
 <!-- posts:end -->
 
 **Latest on [YouTube](https://www.youtube.com/@techspheredynamics9753)**
