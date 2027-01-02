@@ -94,8 +94,8 @@ Latest stable: [ALDC 6.3.1](https://github.com/javiarmesto/ALDC-AL-Development-C
 **Latest on [YouTube](https://www.youtube.com/@techspheredynamics9753)**
 
 <!-- videos:start -->
-- [The Agenda Won’t Build Itself \| Four AL Copilots • Ep 2](https://www.youtube.com/watch?v=savJohvXxbY) · 26 Dec 2026
-- [Should I Go to CronusConf? \| Copilot Studio • Ep 1](https://www.youtube.com/watch?v=ZKeEHxFysts) · 24 Dec 2026
-- [The CronusConf Chronicles \| The Whole Story in 8 Agents • Prologue](https://www.youtube.com/watch?v=SGDiPC45XZc) · 24 Dec 2026
-- [BCQuality in 43 seconds: review an AL development plan](https://www.youtube.com/shorts/cBUKd_NiHMo) · 21 Dec 2026
+- [Mi 2026 en Business Central \| De aprender a compartir y construir con IA](https://www.youtube.com/watch?v=aVmJ6-HBGTk) · 30 Dec 2026
+- [My 2026 in Business Central \| What I learned, shared and built with AI](https://www.youtube.com/watch?v=RSKggJhPkXk) · 30 Dec 2026
+- [1,129 GitHub contributions in 30 seconds #Shorts](https://www.youtube.com/shorts/BOHy-Ak0yQk) · 30 Dec 2026
+- [Mi 2026 en GitHub : Este año elegí crear:](https://www.youtube.com/watch?v=kAFHReOmVmc) · 30 Dec 2026
 <!-- videos:end -->
